@@ -1,0 +1,95 @@
+{
+  "system_status": {
+    "datasets_available": true,
+    "python_packages": {
+      "numpy": true,
+      "matplotlib": true,
+      "scikit-learn": false,
+      "torch": true,
+      "rasterio": true,
+      "h5py": true,
+      "pandas": true,
+      "opencv-python": false
+    },
+    "analysis_completed": true
+  },
+  "datasets": {
+    "datasets_found": true,
+    "files": {
+      "hyperspectral": [
+        {
+          "name": "PRS_L2D_STD_20201214060713_20201214060717_0001.he5",
+          "size_mb": 1937.3,
+          "path": "src\\datasets\\Hypersepctral Anomaly Datasets\\PRS_L2D_STD_20201214060713_20201214060717_0001\\PRS_L2D_STD_20201214060713_20201214060717_0001.he5"
+        }
+      ],
+      "thermal": [
+        {
+          "name": "LC09_L2SP_141045_20250604_20250605_02_T1_QA_PIXEL.TIF",
+          "size_mb": 1.3,
+          "type": "other"
+        },
+        {
+          "name": "LC09_L2SP_141045_20250604_20250605_02_T1_QA_RADSAT.TIF",
+          "size_mb": 0.2,
+          "type": "other"
+        },
+        {
+          "name": "LC09_L2SP_141045_20250604_20250605_02_T1_SR_B1.TIF",
+          "size_mb": 80.7,
+          "type": "spectral"
+        },
+        {
+          "name": "LC09_L2SP_141045_20250604_20250605_02_T1_SR_B2.TIF",
+          "size_mb": 81.5,
+          "type": "spectral"
+        },
+        {
+          "name": "LC09_L2SP_141045_20250604_20250605_02_T1_SR_B3.TIF",
+          "size_mb": 83.6,
+          "type": "spectral"
+        }
+      ]
+    }
+  },
+  "analysis": {
+    "hyperspectral_analysis": {
+      "data_shape": [
+        50,
+        50,
+        20
+      ],
+      "anomalies_detected": 175,
+      "anomaly_locations": [
+        [
+          10,
+          10
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          15,
+          40
+        ]
+      ],
+      "detection_threshold": 0.24707073879671282
+    },
+    "thermal_analysis": {
+      "data_shape": [
+        50,
+        50
+      ],
+      "temperature_range_k": [
+        283.2523295207565,
+        304.83780366634466
+      ],
+      "temperature_range_c": [
+        10.102329520756541,
+        31.687803666344678
+      ],
+      "thermal_anomalies": 83
+    }
+  }
+}

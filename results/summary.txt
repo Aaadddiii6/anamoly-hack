@@ -1,0 +1,24 @@
+ANOMALY DETECTION SYSTEM REPORT
+========================================
+
+SYSTEM STATUS:
+  Datasets available: True
+  Analysis completed: True
+
+DATASETS FOUND:
+  hyperspectral: 1 files
+  thermal: 5 files
+
+PACKAGE STATUS:
+  ✅ numpy
+  ✅ matplotlib
+  ❌ scikit-learn
+  ✅ torch
+  ✅ rasterio
+  ✅ h5py
+  ✅ pandas
+  ❌ opencv-python
+
+ANALYSIS RESULTS:
+  Hyperspectral anomalies detected: 175
+  Thermal anomalies detected: 83
